@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "456380835358",
+    "project_id": "smartsecurity-76594",
+    "storage_bucket": "smartsecurity-76594.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456380835358:android:f53005e73466ee5ccf300f",
+        "android_client_info": {
+          "package_name": "com.example.smartsecurityapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANS690y0XTcysWkAIgGwsL1Me97N3abeg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
